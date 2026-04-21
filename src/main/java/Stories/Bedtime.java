@@ -25,12 +25,7 @@ public class Bedtime {
             }
 
 
-
-
-
-
             bufReader.close();
-
 
         }
         catch(IOException e) {
